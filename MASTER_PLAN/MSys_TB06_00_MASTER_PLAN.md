@@ -1,5 +1,11 @@
 # MSys_TB06 – Master Plan del menu dei progetti
 
+**Livello superiore (top down)**: [Master plan generale MSYS](../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html) - regole valide per tutti i microprogetti · [Struttura delle cartelle e collegamenti](../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_05_STRUTTURA_E_COLLEGAMENTI.html) · [Aggiornamenti](../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html#12-aggiornamenti-per-anno-e-data)
+
+**Promemoria R6 - Documentazione e navigazione**: il master plan generale da' la vista dall'alto e la macro struttura, questo master plan il dettaglio e la micro struttura del microprogetto (menu MSYS a sinistra > microprogetto > Struttura della cartella); ogni spiegazione sta in un solo posto, altrove solo il link. [Istruzioni e spiegazione](../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html#r6-documentazione-di-ogni-microprogetto)
+
+**Promemoria R8 - Servizi tra microprogetti**: per usare dati, classi o form di un altro microprogetto non si copia niente: dati collegati, classi TB12, oppure si apre il proprietario come programma separato con un parametro (es. navigare con TB99 dentro DF13); guida per il cliente e per il proprietario e catalogo dei servizi. [Istruzioni e spiegazione](../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html#01d-servizi-tra-microprogetti-come-si-offrono-e-come-si-usano)
+
 Mini-progetto **TB06_MENU** del super-progetto MSys, cartella `C:\CASA\LINGUAGGI\ACCESS\PROGETTI_MDB\MSYS\MSys_TB06_MENU\`.
 
 Tre database back-end lavorano insieme per:
